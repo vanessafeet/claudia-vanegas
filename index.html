@@ -1,149 +1,345 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Propuesta de Videos Personalizados</title>
+<meta name="theme-color" content="#090909">
+<title>Registro de Claudia Angélica Estrada Vanegas</title>
 
 <style>
-    * {
-        box-sizing: border-box;
-    }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
+body {
+  min-height: 100vh;
+  padding: 35px 18px;
+  background:
+    radial-gradient(circle at top, #292014 0%, #090909 55%);
+  color: #f5e7c5;
+  font-family: Georgia, serif;
+}
 
-        /* IMAGEN DE FONDO */
-        background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center fixed;
-        background-size: cover;
-        position: relative;
-    }
+.container {
+  max-width: 900px;
+  width: 100%;
+  margin: auto;
+  padding: 40px;
+  background: linear-gradient(145deg,#1b1b19,#090909);
+  border: 1px solid #b9954d;
+  border-radius: 22px;
+  box-shadow: 0 20px 70px #000;
+}
 
-    /* Overlay oscuro */
-    body::before {
-        content: "";
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: rgba(0,0,0,0.6);
-        z-index: -1;
-    }
+.header {
+  text-align: center;
+  padding-bottom: 30px;
+}
 
-    .container {
-        max-width: 1100px;
-        margin: 20px auto;
-        background: rgba(255,255,255,0.95);
-        padding: 20px;
-        border-radius: 12px;
-        box-shadow: 0 0 15px rgba(0,0,0,0.3);
-    }
+.flag {
+  font-size: 65px;
+  margin-bottom: 12px;
+}
 
-    h1 {
-        text-align: center;
-        font-size: 24px;
-    }
+.country {
+  color: #d4af61;
+  letter-spacing: 6px;
+  font-size: 12px;
+}
 
-    h2, h3 {
-        text-align: center;
-        margin: 5px 0;
-    }
+h1 {
+  color: #efd28b;
+  font-size: clamp(25px,5vw,40px);
+  line-height: 1.25;
+  margin: 20px 0;
+}
 
-    .table-container {
-        overflow-x: auto;
-        margin-top: 15px;
-    }
+.subtitle {
+  color: #aaa;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
 
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        min-width: 700px;
-    }
+.sender {
+  margin-top: 25px;
+  padding: 15px;
+  border-top: 1px solid #66502c;
+  border-bottom: 1px solid #66502c;
+  color: #e5c477;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
 
-    th, td {
-        padding: 10px;
-        text-align: center;
-        border-bottom: 1px solid #ddd;
-    }
+.total-card {
+  text-align: center;
+  padding: 30px 15px;
+  margin: 15px 0 35px;
+  border: 1px solid #b9954d;
+  border-radius: 16px;
+  background: linear-gradient(120deg,#201b12,#111);
+}
 
-    th {
-        background: #333;
-        color: white;
-    }
+.total-label {
+  color: #aaa;
+  font-family: Arial,sans-serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
 
-    tr:hover {
-        background: #f1f1f1;
-    }
+.total-value {
+  display: block;
+  color: #f0cc75;
+  font-size: clamp(38px,8vw,58px);
+  margin: 15px 0;
+}
 
-    .resumen {
-        margin-top: 20px;
-        padding: 15px;
-        background: #eee;
-        font-weight: bold;
-        text-align: center;
-        border-radius: 8px;
-    }
+.currency {
+  color: #aaa;
+  font-family: Arial,sans-serif;
+  font-size: 12px;
+}
 
-    /* Responsive */
-    @media (max-width: 600px) {
-        h1 {
-            font-size: 18px;
-        }
+.section-title {
+  color: #d9b76c;
+  letter-spacing: 3px;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
 
-        th, td {
-            font-size: 12px;
-            padding: 6px;
-        }
-    }
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 440px;
+}
+
+th {
+  padding: 16px 12px;
+  text-align: left;
+  color: #d8b66b;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #92713c;
+}
+
+td {
+  padding: 20px 12px;
+  border-bottom: 1px solid #303030;
+  color: #ddd;
+  font-family: Arial,sans-serif;
+  font-size: 14px;
+}
+
+tr:hover {
+  background: #211d15;
+}
+
+.amount {
+  color: #edc875;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid #40331f;
+  color: #8d805f;
+  font-size: 11px;
+  letter-spacing: 2px;
+  line-height: 2;
+}
+
+.print-button {
+  display: block;
+  margin: 28px auto 0;
+  padding: 14px 28px;
+  border: 1px solid #d8b66b;
+  border-radius: 8px;
+  background: linear-gradient(120deg,#d7b66b,#9d7837);
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.print-button:hover {
+  filter: brightness(1.15);
+}
+
+@media(max-width:600px) {
+  body {
+    padding: 15px 10px;
+  }
+
+  .container {
+    padding: 23px 15px;
+    border-radius: 15px;
+  }
+
+  .flag {
+    font-size: 52px;
+  }
+
+  .country {
+    letter-spacing: 4px;
+  }
+
+  .sender {
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
+  td,th {
+    padding: 15px 8px;
+    font-size: 12px;
+  }
+
+  .footer {
+    font-size: 9px;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+    padding: 0;
+    color: black;
+  }
+
+  .container {
+    box-shadow: none;
+    border: 1px solid #b9954d;
+    max-width: 100%;
+  }
+
+  .print-button {
+    display: none;
+  }
+}
 </style>
 </head>
+
 <body>
 
-<div class="container">
+<main class="container">
 
-<h1>Propuesta de videos personalizados</h1>
+  <header class="header">
+    <div class="flag">🇸🇻</div>
+    <div class="country">REPÚBLICA DE EL SALVADOR</div>
 
-<h2>Cliente: Mike Rosales</h2>
-<h3>Proveedor: Claudia Vanegas</h3>
+    <h1>
+      Claudia Angélica<br>
+      Estrada Vanegas
+    </h1>
 
-<div class="table-container">
-<table>
-    <thead>
-        <tr>
-            <th>Cliente</th>
-            <th>Proveedor</th>
-            <th>Servicio</th>
-            <th>Monto</th>
-            <th>Mes</th>
-            <th>Fecha</th>
-            <th>Método</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Enero</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Febrero</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Marzo</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Abril</td><td>30 abril</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Mayo</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Junio</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Julio</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Agosto</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Septiembre</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Octubre</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Noviembre</td><td>-</td><td>WU</td></tr>
-        <tr><td>Mike</td><td>Claudia</td><td>5 videos de pies</td><td>$150</td><td>Diciembre</td><td>-</td><td>WU</td></tr>
-    </tbody>
-</table>
-</div>
+    <p class="subtitle">
+      Registro personal de envíos recibidos
+    </p>
 
-<div class="resumen">
-    Total anual: $1800 <br>
-    Incluye 5 videos personalizados de pies cada mes
-</div>
+    <div class="sender">
+      ENVIADO POR<br>
+      <strong>MIKE ROSALES</strong>
+    </div>
+  </header>
 
-</div>
+  <section class="total-card">
+    <div class="total-label">TOTAL DE DINERO ENVIADO</div>
+    <strong class="total-value" id="total">$0.00</strong>
+    <div class="currency">USD · DÓLARES AMERICANOS</div>
+  </section>
+
+  <section>
+    <h2 class="section-title">✦ HISTORIAL DE ENVÍOS</h2>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>FECHA</th>
+            <th>CONCEPTO</th>
+            <th>MONTO</th>
+          </tr>
+        </thead>
+
+        <tbody id="records"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <button class="print-button" onclick="window.print()">
+    ✦ IMPRIMIR REGISTRO
+  </button>
+
+  <footer class="footer">
+    🇸🇻 EL SALVADOR<br>
+    REGISTRO DE ENVÍOS · 2026<br>
+    MIKE ROSALES
+  </footer>
+
+</main>
+
+<script>
+const envios = [
+  {
+    fecha: "26-02-2026",
+    concepto: "San Valentín ❤️",
+    monto: 100
+  },
+  {
+    fecha: "22-09-2026",
+    concepto: "Por necesidad",
+    monto: 50
+  },
+  {
+    fecha: "09-11-2026",
+    concepto: "Por el evento",
+    monto: 50
+  },
+  {
+    fecha: "17-12-2026",
+    concepto: "Cine Doomsday 🎬",
+    monto: 50
+  }
+];
+
+const records = document.getElementById("records");
+const totalElement = document.getElementById("total");
+
+let total = 0;
+
+envios.forEach(envio => {
+  total += envio.monto;
+
+  const fila = document.createElement("tr");
+
+  const fecha = document.createElement("td");
+  fecha.textContent = envio.fecha;
+
+  const concepto = document.createElement("td");
+  concepto.textContent = envio.concepto;
+
+  const monto = document.createElement("td");
+  monto.textContent = "$" + envio.monto.toFixed(2);
+  monto.className = "amount";
+
+  fila.append(fecha, concepto, monto);
+  records.appendChild(fila);
+});
+
+totalElement.textContent = total.toLocaleString("en-US", {
+  style: "currency",
+  currency: "USD"
+});
+</script>
 
 </body>
 </html>
